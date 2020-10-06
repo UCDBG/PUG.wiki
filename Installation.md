@@ -56,16 +56,16 @@ cd $HOME/PUG
 
 + Run configure
 
-We support several configuration options (all supported options are shown below). The most important ones are the options that tell our system where to find the OCI and OCILIB libraries and options that determine which backends should be supported.
+We support several configuration options (all supported options are shown below). The most important ones are the options that 1) tell our system where to find the OCI and OCILIB libraries and 2) determine which backends should be supported.
 
-    + `--with-oci-lib=X` - set location of Oracle OCI library shared library files
-    + `--with-oci-headers=X` - set location of Oracle OCI library header files
-    + `--with-ocilib=X` - set location of OCILIB library
-    + `--with-libpq=X` - set location of PostgreSQL libpq library
-    + `--disable-oracle` - do not build with support for Oracle backends
-    + `--disable-postgres` - do not build with support for Postgres backends
-    + `--disable-sqlite` - do not build with support for SQLite backends
-    + `--disable-monetdb` - do not build with support for MonetDB backends
++ `--with-oci-lib=X` - set location of Oracle OCI library shared library files
++ `--with-oci-headers=X` - set location of Oracle OCI library header files
++ `--with-ocilib=X` - set location of OCILIB library
++ `--with-libpq=X` - set location of PostgreSQL libpq library
++ `--disable-oracle` - do not build with support for Oracle backends
++ `--disable-postgres` - do not build with support for Postgres backends
++ `--disable-sqlite` - do not build with support for SQLite backends
++ `--disable-monetdb` - do not build with support for MonetDB backends
 
 Assuming you have installed OCILIB into `$HOME/ocilib` and OCI into `$HOME/instantclient` (refer step 2 above for how to install it), you would run configure as follows:
 
