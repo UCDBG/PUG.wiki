@@ -24,7 +24,7 @@ PUG supports more graph types that correspond to models in provenance semirings 
     + WHY(hop3('a','c')): Why `c` can be reached within 3 hops from `a` (user's interest)
     + FORMAT REDUCED_GP: Request provenance graph
 
-<img src="https://github.com/IITDBGroup/gprom/blob/master/examples/datalogAndProvGraphs/graphs/ProvGraph_why_3hop_a_c.jpg" width="440" align="center">
+<img src="https://github.com/IITDBGroup/gprom/blob/master/examples/datalogAndProvGraphs/graphs/ProvGraph_why_3hop_a_c.jpg" width="400" align="center">
 
 
 The provenance graph explains `c` can be reached from `a` through `a` (self-loop) and `b` as 2 intermediate values. It shows successful derivations and how existing tuples (e.g., the leaf nodes with `(a,a)`, `(a,b)`, and `(b,c)` is in the database) contribute to the derivations.
