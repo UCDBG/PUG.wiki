@@ -28,13 +28,13 @@ Use your package manager to install the necessary build-tools (e.g., `apt-get`).
     + Oracle **OCI** library
     + **OCILIB** library (open source library wrapping OCI)
 
-To build with **PostgreSQL** support you need to install:
-+ PostgreSQL's **libpq** client library
++ For **PostgreSQL** support, install:
+    + PostgreSQL's **libpq** client library
 
-To build with **SQLite** support you need to install
-+ SQLite3, install the development version as package  **sqlite3-dev** 
++ For **SQLite** support, install
+    + SQLite3, install the development version as package  **sqlite3-dev** 
 
-To build with **MonetDB** support you need the Mapi library
++ For **MonetDB** support, install Mapi library
 
 For detailed guide, go to [here](https://github.com/UCDBG/PUG/wiki/SetupBackends)
 
