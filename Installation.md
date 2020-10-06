@@ -88,7 +88,7 @@ make
 sudo make install
 ```
 
-### You should be able to run PUG by now. The directory `./scripts` has several convenience scripts for running PUG.
+**PUG** is ready! The directory `./scripts` has several convenience scripts for running PUG.
 
 
 # All Configure Options
