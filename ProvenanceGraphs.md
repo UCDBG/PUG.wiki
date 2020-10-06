@@ -14,8 +14,11 @@ PUG is able to compute provenance for user's interests and return this informati
 
 ## Example of Why Provenance
 
-+ `Why` `c` can be reached within 3 hops from `a`
-    + PUG syntax: [hop3(X,Y) :- hop(X,A), hop(A,B), hop(B,Y). WHY(hop3('a','c')) FORMAT REDUCED_GP.](https://github.com/IITDBGroup/gprom/blob/master/examples/datalogAndProvGraphs/ProvGraph_why_3hop_a_c.dl)
++ [hop3(X,Y) :- hop(X,A), hop(A,B), hop(B,Y). WHY(hop3('a','c')) FORMAT REDUCED_GP.](https://github.com/IITDBGroup/gprom/blob/master/examples/datalogAndProvGraphs/ProvGraph_why_3hop_a_c.dl)
+
+    + hop3(X,Y) :- hop(X,A), hop(A,B), hop(B,Y): 3hop query in Datalog
+    + WHY(hop3('a','c')): Why `c` can be reached within 3 hops from `a` (user's interest)
+    + FORMAT REDUCED_GP: Request provenance graph
 
 <img src="https://github.com/IITDBGroup/gprom/blob/master/examples/datalogAndProvGraphs/graphs/ProvGraph_why_3hop_a_c.jpg" width="440" align="center">
 
@@ -26,10 +29,14 @@ The provenance graph explains `c` can be reached from `a` through `a` (self-loop
 
 ## Example for Why-Not Provenance
 
-+ `Why-not` `c` can reach `a` within 3 hops
-  * [hop3(X,Y) :- hop(X,A), hop(A,B), hop(B,Y). WHYNOT(hop3('c','a')) FORMAT REDUCED_GP.](https://github.com/IITDBGroup/gprom/blob/master/examples/datalogAndProvGraphs/ProvGraph_whynot_3hop_c_a.dl)
++ [hop3(X,Y) :- hop(X,A), hop(A,B), hop(B,Y). WHYNOT(hop3('c','a')) FORMAT REDUCED_GP.](https://github.com/IITDBGroup/gprom/blob/master/examples/datalogAndProvGraphs/ProvGraph_whynot_3hop_c_a.dl)
+
+    + hop3(X,Y) :- hop(X,A), hop(A,B), hop(B,Y): 3 hop query in Datalog
+    + WHYNOT(hop3('c','a')): Why `c` cannot reach `a` within 3 hops
+    + FORMAT REDUCED_GP: Request provenance graph
+ 
 
 <img src="https://github.com/IITDBGroup/gprom/blob/master/examples/datalogAndProvGraphs/graphs/ProvGraph_whynot_3hop_c_a.jpg" width="1000">
 
-The explanation represented as a provenance graph above justifies the query evaluation, i.e., why `c` cannot reach `a` within 3 hops. All the failed derivations are part of the graph and nodes are colored in red as failed. For example, the very first rule derivation from the left shows it is one of the ways to be failed since there do not exist tuples `(c,b)` and `(b,b)` (but a tuple `(b,a)` exists so that it cannot be part of the graph).
+The provenance graph explains why `c` cannot reach `a` within 3 hops. All the failed derivations are part of the graph for the justification. For example, the very first rule derivation from the left (one way of failure) shows missing tuples `(c,b)` and `(b,b)` (a tuple `(b,a)` exists in the database and, thus, it isn't part of the graph) and how these tuples contribute to the failed derivations.
 
