@@ -6,6 +6,10 @@ PUG is able to compute provenance for user's interests and return this informati
 ### Graph Types
 + `Provenance Graph` justifies the existence (absence) of a result as the success (failure) to derive the result through the rules of the query. Furthermore, it explains how the existence (absence) of tuples in the database caused the derivation to succeed (fail). There are three types of nodes in the graph: `rule nodes` (boxes labeled with a rule identifier and the constant arguments of a rule derivation), `goal nodes` (rounded boxes labeled with a rule identifier and the goal’s position in the rule’s body), and `tuple nodes` (ovals). The nodes are either colored as green (successful/existing) or red (failed/missing).
 
++ `Lineage Graph` explains the tuple dependencies. That is, the graph contains only tuple nodes (ovals) to show the existing and/or missing tuples in the database that contribute existing and/or missing results.
+
+PUG supports more graph types that correspond to models in provenance semirings such as Trio, Boolean semiring, and PosBool.
+
 
 ## Example Relation HOP
 <img style="float: left;" src="https://github.com/IITDBGroup/gprom/blob/master/examples/HOP_Table.jpg" width="125">
