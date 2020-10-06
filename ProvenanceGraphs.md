@@ -24,7 +24,7 @@ The provenance graph on the left is shown as an explanation for the input progra
 <br><br><br>
 
 
-## Examples for Why-Not Questions ##
+## Examples for Why-Not Questions 
 
 + `Why-not` `c` can reach `a` within 3 hops
   * [hop3(X,Y) :- hop(X,A), hop(A,B), hop(B,Y). WHYNOT(hop3('c','a')) FORMAT REDUCED_GP.](https://github.com/IITDBGroup/gprom/blob/master/examples/datalogAndProvGraphs/ProvGraph_whynot_3hop_c_a.dl)
