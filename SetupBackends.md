@@ -80,17 +80,18 @@ make
 sudo make install
 ```
 
-If you do not have access to an Oracle database to be used with PUG, consider to install one. Some versions of the database are available for download here [http://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html](http://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html).
+If you do not have access to an Oracle database to be used with PUG, consider to install one. Some versions of the database are available for download [here](http://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html).
 
 
 
 ## Install and setup the PostgreSQL libpq
 
-On most systems, you can use the package manager to install **libpq**. For example, on Ubuntu or Debian
+On most systems such as Ubuntu or Debian, you can use the package manager to install **libpq**.
 
 ```sh
 sudo apt-get install libpq-dev
 ```
+
 Unless you plan to connect to an existing Postgres database server, you may also want to install PostgreSQL itself:
 
 ```sh
@@ -103,9 +104,7 @@ On Mac OS X, you can use a package manager like `fink`, `homebrew`, or `macports
 
 ## Install and setup SQLite
 
-Install the sqlite3 development version using a package manager install **sqlite3-dev**
-
-For example, on Ubuntu or Debian
+Similarly, install the sqlite3 development version using a package manager install **sqlite3-dev**
 
 ```sh
 sudo apt-get install sqlite3-dev
