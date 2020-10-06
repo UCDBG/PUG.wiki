@@ -42,7 +42,7 @@ For detailed guide, go to [SetupBackends](https://github.com/UCDBG/PUG/wiki/Setu
 
 ## Step3: Build PUG
 
-Clone the repository from github and get into the directory you cloned the repository
+1. Clone the repository from github and get into the directory you cloned the repository
 
 ```sh
 cd $HOME/PUG
