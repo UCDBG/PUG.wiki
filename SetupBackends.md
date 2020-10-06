@@ -104,7 +104,7 @@ On Mac OS X, you can use a package manager like `fink`, `homebrew`, or `macports
 
 ## Install and setup SQLite
 
-Similarly, install the sqlite3 development version using a package manager install **sqlite3-dev**
+Similarly, install the sqlite3 development version **sqlite3-dev** using a package manager
 
 ```sh
 sudo apt-get install sqlite3-dev
