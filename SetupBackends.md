@@ -7,20 +7,29 @@ Oracle deploys the required **OIC** library as part of their instantclient packa
 
 ### Setup environment and configure OCI lib
 
-#### Linux
-
 + Move the extracted files to a directory of your choice, e.g., `$HOME/instantclient`. 
-+ Change to this directory and create symbolic links for the libraries. You should see several `.so.XX.Y` files in the directory where `XX.Y` is the oracle version.
-+ You need to create links `libclntsh.so` and `libocci.so` in this directory that link to the files `libclntsh.so.XX.Y` and `libocci.so.XX.Y`:
++ Change to this directory and create symbolic links for the libraries. You should see several `.so.XX.Y` (`dylib.XX.Y` for MAC OS) files in the directory where `XX.Y` is the oracle version.
+
+#### Linux
++ Create links `libclntsh.so` and `libocci.so` in this directory that link to the files `libclntsh.so.XX.Y` and `libocci.so.XX.Y`:
 
 ```sh
 ln -s libclntsh.so.XX.Y libclntsh.so
 ln -s libocci.so.XX.Y libocci.so
 ```
 
+#### Max OS X
+
++ Create links `libclntsh.dylib` and `libocci.dylib` in this directory that link to the files `libclntsh.dylib.XX.Y` and `libocci.dylib.XX.Y`:
+
+```sh
+ln -s libclntsh.dylib.XX.Y libclntsh.dylib
+ln -s libocci.dylib.XX.Y libocci.dylib
+```
+
 + Tell your system where to find these libraries
     + Option1
-        + Set the `LD_LIBRARY_PATH` path variable in your shell profile (e.g., `.bashrc`)
+        + Set the `LD_LIBRARY_PATH` (`DYLD_LIBRARY_PATH` for MAC OS) path variable in your shell profile (e.g., `.bashrc`)
         + Add your oracle instantclient path, e.g., `$HOME/instantclient`
         + Add the following line to the end of your `.bashrc` file:
 
@@ -31,17 +40,10 @@ ln -s libocci.so.XX.Y libocci.so
     + Option2
         + Add the path to `/etc/ld.so.conf` and then run `/sbin/ldconfig`
 
-Run `sqlplus` to test whether your **OCI** setup is operational.
++ Run `sqlplus` to test whether your **OCI** setup is operational.
 
 
-#### Max OS X
 
-On Mac OS X you have to use `DYLD_LIBRARY_PATH` instead of `LD_LIBRARY_PATH`. Furthermore, dynamic link libraries use the `.dylib` extension instead of `.so` on Linux. Thus, to create the symbolic links on Mac OS X use:
-
-```sh
-ln -s libclntsh.dylib.XX.Y libclntsh.dylib
-ln -s libocci.dylib.XX.Y libocci.dylib
-```
 
 ## Install the OCILIB library (OPTIONAL)
 
