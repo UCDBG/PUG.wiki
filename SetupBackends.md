@@ -86,7 +86,7 @@ If you do not have access to an Oracle database to be used with PUG, consider in
 
 ## Install and setup the PostgreSQL libpq
 
-The steps in this section have to be followed if you plan to install with PostgreSQL backend support. On most systems you can use the package manager to install **libpq**. For example, on Ubuntu or Debian
+On most systems, you can use the package manager to install **libpq**. For example, on Ubuntu or Debian
 
 ```sh
 sudo apt-get install libpq-dev
@@ -97,11 +97,13 @@ Unless you plan to connect to an existing Postgres database server, you may also
 sudo apt-get install postgresql
 ```
 
-On Mac OS X you can use a package manager like `fink`, `homebrew`, or `macports`. Alternatively, you can build PostgreSQL from source or install one of the prepackaged binaries: [https://www.postgresql.org/download/](https://www.postgresql.org/download/).
+On Mac OS X, you can use a package manager like `fink`, `homebrew`, or `macports`. Alternatively, you can build PostgreSQL from source or install one of the prepackaged binaries: [https://www.postgresql.org/download/](https://www.postgresql.org/download/).
+
+
 
 ## Install and setup SQLite
 
-If you want to install with SQLite backend support, then you need to install the sqlite3 development version. Using a package manager install **sqlite3-dev**
+Install the sqlite3 development version using a package manager install **sqlite3-dev**
 
 For example, on Ubuntu or Debian
 
@@ -109,7 +111,9 @@ For example, on Ubuntu or Debian
 sudo apt-get install sqlite3-dev
 ```
 
-On Mac OS X you can use a package manager like `fink`, `homebrew`, or `macports`. Alternatively, build SQLite from source: [https://sqlite.org/download.html](https://sqlite.org/download.html).
+On Mac OS X, you can use a package manager like `fink`, `homebrew`, or `macports`. Alternatively, build SQLite from source: [https://sqlite.org/download.html](https://sqlite.org/download.html).
+
+
 
 ## Install and setup MonetDB
 
