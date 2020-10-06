@@ -42,19 +42,19 @@ For detailed guide, go to [SetupBackends](https://github.com/UCDBG/PUG/wiki/Setu
 
 ## Step3: Build PUG
 
-+ Clone the repository from github and get into the directory you cloned the repository
+1. Clone the repository from github and get into the directory you cloned the repository
 
 ```sh
 cd $HOME/PUG
 ```
 
-+ Run autotools (provided)
+2. Run autotools (provided)
 
 ```sh
 ./autogen.sh
 ```
 
-+ Run configure
+3. Run configure
 
 We support several configuration options (all supported options are shown below). The most important ones are the options that 1) tell our system where to find the OCI and OCILIB libraries and 2) determine which backends should be supported.
 
@@ -75,20 +75,19 @@ Assuming you have installed OCILIB into `$HOME/ocilib` and OCI into `$HOME/insta
 
 If you are building with Oracle backend support and `configure` does not find either OCI or OCILIB, then there will be an error message. In this case, you need to make sure that the paths you provide are correct and the your environment is set up correctly (e.g., `LD_LIBRARY_PATH` respective `DYLD_LIBRARY_PATH`). Same applies for `libpq` (PostgreSQL backends) and `sqlite3-dev` (SQLite backends).
 
-+ Build the system by calling
+4. Run make to build the system
 
 ```sh
 make
 ```
 
-+ Run make install to install the binary and manual file
+5. Run make install to install the binary and manual file
 
 ```sh
 sudo make install
 ```
 
-
-You should be able to run PUG by now. The directory `./scripts` has several convenience scripts for running PUG.
+### You should be able to run PUG by now. The directory `./scripts` has several convenience scripts for running PUG.
 
 
 # All Configure Options
