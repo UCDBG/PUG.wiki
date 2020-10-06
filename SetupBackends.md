@@ -1,4 +1,4 @@
-## Install and setup the Oracle OCI library
+## Install and setup the Oracle OCI and OCILIB library
 
 Oracle deploys the required **OIC** library as part of their instantclient package. 
 
@@ -42,8 +42,7 @@ Oracle deploys the required **OIC** library as part of their instantclient packa
 
 
 
-
-## Install the OCILIB library (OPTIONAL)
+### Install the OCILIB library
 
 **OCILIB** is an open-source library that provides a more convenient wrapper around **OCI**.
 
@@ -84,7 +83,7 @@ If you do not have access to an Oracle database to be used with GProM, consider 
 
 
 
-## Install and setup the PostgreSQL libpq (OPTIONAL)
+## Install and setup the PostgreSQL libpq
 
 The steps in this section have to be followed if you plan to install with PostgreSQL backend support. On most systems you can use the package manager to install **libpq**. For example, on Ubuntu or Debian
 
@@ -99,7 +98,7 @@ sudo apt-get install postgresql
 
 On Mac OS X you can use a package manager like `fink`, `homebrew`, or `macports`. Alternatively, you can build PostgreSQL from source or install one of the prepackaged binaries: [https://www.postgresql.org/download/](https://www.postgresql.org/download/).
 
-## Install and setup SQLite (OPTIONAL)
+## Install and setup SQLite
 
 If you want to install with SQLite backend support, then you need to install the sqlite3 development version. Using a package manager install **sqlite3-dev**
 
@@ -111,6 +110,6 @@ sudo apt-get install sqlite3-dev
 
 On Mac OS X you can use a package manager like `fink`, `homebrew`, or `macports`. Alternatively, build SQLite from source: [https://sqlite.org/download.html](https://sqlite.org/download.html).
 
-## Install and setup MonetDB (OPTIONAL)
+## Install and setup MonetDB
 
 Please have a look at [https://www.monetdb.org/Downloads](https://www.monetdb.org/Downloads) to see how to install and setup MonetDB. 
