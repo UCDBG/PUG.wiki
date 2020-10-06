@@ -9,18 +9,18 @@ PUG is written in C and is build using the GNU suite of build tools. PUG can be 
 Use your package manager to install the necessary build-tools (e.g., `apt-get`).
 
 
-### Required build-tools and libraries
-+ A C compiler: e.g., **gcc**
-+ **GNU autotools**
-+ **libtool**
-+ **flex** and **bison** (2.7 or higher)
++ Required build-tools and libraries
+    + A C compiler: e.g., **gcc**
+    + **GNU autotools**
+    + **libtool**
+    + **flex** and **bison** (2.7 or higher)
 
-### Optional tools for development:
-+ A debugger: e.g., **gdb**
-+ A profiler: e.g., **gprof** or **google performance tools**
-+ **valgrind**
-+ **readline**: to have a command history in the PUG shell
-+ **ant**: to build the Java bindings (currently not fully operational)
++ Optional tools for development:
+    + A debugger: e.g., **gdb**
+    + A profiler: e.g., **gprof** or **google performance tools**
+    + **valgrind**
+    + **readline**: to have a command history in the PUG shell
+    + **ant**: to build the Java bindings (currently not fully operational)
 
 
 ## Step2: Install and set-up dependencies for backends
