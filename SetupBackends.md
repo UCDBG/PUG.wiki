@@ -116,4 +116,4 @@ On Mac OS X, you can use a package manager like `fink`, `homebrew`, or `macports
 
 ## Install and setup MonetDB
 
-Please have a look at [https://www.monetdb.org/Downloads](https://www.monetdb.org/Downloads) to see how to install and setup MonetDB. 
+To install and setup MonetDB, please see [https://www.monetdb.org/Downloads](https://www.monetdb.org/Downloads). 
