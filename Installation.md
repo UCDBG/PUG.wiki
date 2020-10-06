@@ -67,13 +67,13 @@ cd $HOME/PUG
 + `--disable-sqlite` - do not build with support for SQLite backends
 + `--disable-monetdb` - do not build with support for MonetDB backends
 
-Assuming you have installed OCILIB into `$HOME/ocilib` and OCI into `$HOME/instantclient` (refer step 2 above for how to install it), you would run configure as follows:
+   Assuming you have installed OCILIB into `$HOME/ocilib` and OCI into `$HOME/instantclient` (refer step 2 above for how to install it), you would run configure as follows:
 
 ```sh
 ./configure --with-oci-lib=$HOME/instantclient --with-oci-headers=$HOME/instantclient/sdk/include --with-ocilib=$HOME/ocilib
 ```
 
-If you are building with Oracle backend support and `configure` does not find either OCI or OCILIB, then there will be an error message. In this case, you need to make sure that the paths you provide are correct and the your environment is set up correctly (e.g., `LD_LIBRARY_PATH` respective `DYLD_LIBRARY_PATH`). Same applies for `libpq` (PostgreSQL backends) and `sqlite3-dev` (SQLite backends).
+   If you are building with Oracle backend support and `configure` does not find either OCI or OCILIB, then there will be an error message. In this case, you need to make sure that the paths you provide are correct and the your environment is set up correctly (e.g., `LD_LIBRARY_PATH` respective `DYLD_LIBRARY_PATH`). Same applies for `libpq` (PostgreSQL backends) and `sqlite3-dev` (SQLite backends).
 
 4. Run make to build the system
 
