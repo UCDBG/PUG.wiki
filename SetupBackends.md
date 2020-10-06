@@ -4,11 +4,8 @@ Oracle deploys the required **OIC** library as part of their instantclient packa
 
 1. Download `basic`, `sdk` and `sqlplus` packages for your operating system from [http://www.oracle.com/technetwork/database/features/instant-client/index-097480.html](http://www.oracle.com/technetwork/database/features/instant-client/index-097480.html).
 2. Extract these files into a directory of your choice.
-3. Setup your environment to work with **OCI**
 
 ### Setup environment and configure OCI lib
-
-This library requires a few tweaks to work that depend on whether you run on Linux or Mac OS X. 
 
 #### Linux
 
