@@ -67,7 +67,7 @@ cd $HOME/PUG
 + `--disable-sqlite` - do not build with support for SQLite backends
 + `--disable-monetdb` - do not build with support for MonetDB backends
 
- Assuming you have installed OCILIB into `$HOME/ocilib` and OCI into `$HOME/instantclient` (refer step 2 above for how to install it), you would run configure as follows:
+ Assuming you have installed OCILIB into `$HOME/ocilib` and OCI into `$HOME/instantclient` (refer **Step2** above for how to install it), you would run configure as follows:
 
 ```sh
 ./configure --with-oci-lib=$HOME/instantclient --with-oci-headers=$HOME/instantclient/sdk/include --with-ocilib=$HOME/ocilib
