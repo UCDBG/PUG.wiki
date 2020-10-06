@@ -51,11 +51,12 @@ Oracle deploys the required **OIC** library as part of their instantclient packa
 
 + Run `configure`
 
-Two important options: 
+    Two important options: 
+
     + `--with-oracle-headers-path`: location of the Oracle OCI header files
     + `--with-oracle-lib-path`: location of the Oracle OCI shared libraries
 
-The header files (`.h`) files are usually installed in the `sdk/include/` subdirectory of your instantclient installation. The `.so` (`.dylib` for MAC OS) shared library files should be in the main folder of your instantclient installation. Thus, if you have installed the instantclient into `$HOME/instantclient`, then you should call configure like this:
+    The header files (`.h`) files are usually installed in the `sdk/include/` subdirectory of your instantclient installation. The `.so` (`.dylib` for MAC OS) shared library files should be in the main folder of your instantclient installation. Thus, if you have installed the instantclient into `$HOME/instantclient`, then you should call configure like this:
 
 ```sh
 ./configure --with-oracle-headers-path=$HOME/instantclient/sdk/include --with-oracle-lib-path=$HOME/instantclient
