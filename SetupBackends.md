@@ -9,23 +9,21 @@ Oracle deploys the required **OIC** library as part of their instantclient packa
 
 + Move the extracted files to a directory of your choice, e.g., `$HOME/instantclient`. 
 + Change to this directory and create symbolic links for the libraries. You should see several `.so.XX.Y` (`dylib.XX.Y` for MAC OS) files in the directory where `XX.Y` is the oracle version.
+    + Linux
+        + Create links `libclntsh.so` and `libocci.so` in this directory that link to the files `libclntsh.so.XX.Y` and `libocci.so.XX.Y`:
 
-#### Linux
-+ Create links `libclntsh.so` and `libocci.so` in this directory that link to the files `libclntsh.so.XX.Y` and `libocci.so.XX.Y`:
+        ```sh
+        ln -s libclntsh.so.XX.Y libclntsh.so
+        ln -s libocci.so.XX.Y libocci.so
+        ```
 
-```sh
-ln -s libclntsh.so.XX.Y libclntsh.so
-ln -s libocci.so.XX.Y libocci.so
-```
+    + Max OS X
+        + Create links `libclntsh.dylib` and `libocci.dylib` in this directory that link to the files `libclntsh.dylib.XX.Y` and `libocci.dylib.XX.Y`:
 
-#### Max OS X
-
-+ Create links `libclntsh.dylib` and `libocci.dylib` in this directory that link to the files `libclntsh.dylib.XX.Y` and `libocci.dylib.XX.Y`:
-
-```sh
-ln -s libclntsh.dylib.XX.Y libclntsh.dylib
-ln -s libocci.dylib.XX.Y libocci.dylib
-```
+        ```sh
+        ln -s libclntsh.dylib.XX.Y libclntsh.dylib
+        ln -s libocci.dylib.XX.Y libocci.dylib
+        ```
 
 + Tell your system where to find these libraries
     + Option1
