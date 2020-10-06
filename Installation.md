@@ -1,6 +1,10 @@
 # Overview
 
-PUG is written in C and is build using the GNU suite of build tools. PUG can be compiled with support for different database backends and is linked against the C client libraries of these database backends. The system can be build on *Linux* and *Mac OS X*. 
+PUG is written in C and is build using the GNU suite of build tools. PUG can be compiled with support for different database backends and is linked against the C client libraries of these database backends. 
+
+Supported OS for build:
++ *Linux*
++ *Mac OS X*. 
 
 
 # Detailed guide
