@@ -8,7 +8,7 @@ PUG is able to compute provenance for user's interests and return this informati
 
 + `Lineage Graph` explains the tuple dependencies. That is, the graph contains only tuple nodes (ovals) to show the existing and/or missing tuples in the database that contribute existing and/or missing results.
 
-PUG supports more graph types that correspond to models in provenance semirings such as Trio, Boolean semiring, and PosBool. Please refer [papers](https://par.nsf.gov/servlets/purl/10082094) for details.
+PUG supports more graph types that correspond to models in provenance semirings such as Trio, Boolean semiring, and PosBool. For details, please refer papers ([VLDBJ](https://par.nsf.gov/servlets/purl/10082094) and [VLDB Demo](http://www.vldb.org/pvldb/vol11/p1954-lee.pdf)).
 
 
 ## Example Relation HOP
