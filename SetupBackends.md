@@ -56,13 +56,13 @@ Oracle deploys the required **OIC** library as part of their instantclient packa
     + `--with-oracle-headers-path`: location of the Oracle OCI header files
     + `--with-oracle-lib-path`: location of the Oracle OCI shared libraries
 
-    The header files (`.h`) files are usually installed in the `sdk/include/` subdirectory of your instantclient installation. The `.so` (`.dylib` for MAC OS) shared library files should be in the main folder of your instantclient installation. Thus, if you have installed the instantclient into `$HOME/instantclient`, then you should call configure like this:
+    The header (`.h`) files are usually installed in the `sdk/include/` subdirectory of your instantclient installation. The `.so` (`.dylib` for MAC OS) shared library files should be in the main folder of your instantclient installation. Thus, if you have installed the instantclient into `$HOME/instantclient`, then you should call configure as follow:
 
     ```sh
     ./configure --with-oracle-headers-path=$HOME/instantclient/sdk/include --with-oracle-lib-path=$HOME/instantclient
     ```
 
-    If you want to install the library in a non-standard location, then use the `prefix` option of configure. E.g.:
+    If you want to install the library in a non-standard location, then use the `prefix` option of configure as follow:
 
     ```sh
     ./configure --with-oracle-headers-path=$HOME/instantclient/sdk/include --with-oracle-lib-path=$HOME/instantclient --prefix=$HOME/ocilib
@@ -80,7 +80,7 @@ make
 sudo make install
 ```
 
-If you do not have access to an Oracle database to be used with PUG, consider installing one. Some versions of the database are available for download here [http://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html](http://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html).
+If you do not have access to an Oracle database to be used with PUG, consider to install one. Some versions of the database are available for download here [http://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html].
 
 
 
