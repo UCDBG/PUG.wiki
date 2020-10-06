@@ -19,7 +19,9 @@ PUG is able to compute provenance for user's interests and return this informati
 
 <img src="https://github.com/IITDBGroup/gprom/blob/master/examples/datalogAndProvGraphs/graphs/ProvGraph_why_3hop_a_c.jpg" width="340" align="left">
 
+<br><br>
 The provenance graph on the left is shown as an explanation for the input program, i.e., `c` can be reached from `a` through `a` (self-loop) and `b` as 2 intermediate values. Every node in the graph is in green, because only a successful derivation exists and tuples to explain this derivation (the leaf nodes with `(a,a)`, `(a,b)`, and `(b,c)`) is in the database.
+<br><br><br><br><br>
 
 
 ## Examples for Why-Not Questions 
