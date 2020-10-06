@@ -28,7 +28,8 @@ ln -s libocci.so.XX.Y libocci.so
         export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/instantclient
         ```
 
-Alternatively you can add the path to `/etc/ld.so.conf` and then run `/sbin/ldconfig`
+    + Option2
+        + Add the path to `/etc/ld.so.conf` and then run `/sbin/ldconfig`
 
 Run `sqlplus` to test whether your **OCI** setup is operational.
 
