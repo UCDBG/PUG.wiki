@@ -56,7 +56,7 @@ cd $HOME/PUG
 
 3. Run configure
 
-We support several configuration options (all supported options are shown below). The most important ones are the options that 1) tell our system where to find the OCI and OCILIB libraries and 2) determine which backends should be supported.
+   We support several configuration options (all supported options are shown below). The most important ones are the options that 1) tell our system where to find the OCI and OCILIB libraries and 2) determine which backends should be supported.
 
 + `--with-oci-lib=X` - set location of Oracle OCI library shared library files
 + `--with-oci-headers=X` - set location of Oracle OCI library header files
