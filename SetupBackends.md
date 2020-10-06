@@ -80,7 +80,7 @@ make
 sudo make install
 ```
 
-If you do not have access to an Oracle database to be used with GProM, consider installing one. Some versions of the database are available for download here [http://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html](http://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html).
+If you do not have access to an Oracle database to be used with PUG, consider installing one. Some versions of the database are available for download here [http://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html](http://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html).
 
 
 
