@@ -15,16 +15,16 @@ PUG is able to compute provenance for user's interests and return this informati
 ## Example of Why Provenance
 
 + `Why` `c` can be reached within 3 hops from `a`
-  * [hop3(X,Y) :- hop(X,A), hop(A,B), hop(B,Y). WHY(hop3('a','c')) FORMAT REDUCED_GP.](https://github.com/IITDBGroup/gprom/blob/master/examples/datalogAndProvGraphs/ProvGraph_why_3hop_a_c.dl)
+[hop3(X,Y) :- hop(X,A), hop(A,B), hop(B,Y). WHY(hop3('a','c')) FORMAT REDUCED_GP.](https://github.com/IITDBGroup/gprom/blob/master/examples/datalogAndProvGraphs/ProvGraph_why_3hop_a_c.dl)
 
-<img src="https://github.com/IITDBGroup/gprom/blob/master/examples/datalogAndProvGraphs/graphs/ProvGraph_why_3hop_a_c.jpg" width="340" align="left">
-
-<br><br>
-The provenance graph on the left is shown as an explanation for the input program, i.e., `c` can be reached from `a` through `a` (self-loop) and `b` as 2 intermediate values. Every node in the graph is in green, because only a successful derivation exists and tuples to explain this derivation (the leaf nodes with `(a,a)`, `(a,b)`, and `(b,c)`) is in the database.
-<br><br><br><br><br>
+<img src="https://github.com/IITDBGroup/gprom/blob/master/examples/datalogAndProvGraphs/graphs/ProvGraph_why_3hop_a_c.jpg" width="440" align="center">
 
 
-## Examples for Why-Not Questions 
+The provenance graph explains `c` can be reached from `a` through `a` (self-loop) and `b` as 2 intermediate values. It shows successful derivations and how existing tuples (e.g., the leaf nodes with `(a,a)`, `(a,b)`, and `(b,c)` is in the database) contribute to the derivations.
+
+
+
+## Example for Why-Not Provenance
 
 + `Why-not` `c` can reach `a` within 3 hops
   * [hop3(X,Y) :- hop(X,A), hop(A,B), hop(B,Y). WHYNOT(hop3('c','a')) FORMAT REDUCED_GP.](https://github.com/IITDBGroup/gprom/blob/master/examples/datalogAndProvGraphs/ProvGraph_whynot_3hop_c_a.dl)
