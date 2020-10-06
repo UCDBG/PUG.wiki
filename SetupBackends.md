@@ -47,8 +47,7 @@ Oracle deploys the required **OIC** library as part of their instantclient packa
 **OCILIB** is an open-source library that provides a more convenient wrapper around **OCI**.
 
 + Download the source from [http://orclib.sourceforge.net/](http://orclib.sourceforge.net/)
-
-Installation instruction can be found at [http://orclib.sourceforge.net/doc/html/group__g__install.html](http://orclib.sourceforge.net/doc/html/group__g__install.html)
+    + Installation instruction can be found at [http://orclib.sourceforge.net/doc/html/group__g__install.html](http://orclib.sourceforge.net/doc/html/group__g__install.html)
 
 + Run `configure`:
 
