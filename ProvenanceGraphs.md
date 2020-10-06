@@ -1,6 +1,6 @@
 # Provenance in PUG #
 
-PUG returns provenance information as so-called provenance graphs that explain why and how a (set of) existing and missing tuple in the result have derived. How to run scripts for computing provenance is available at `trial` page (https://github.com/IITDBGroup/gprom/wiki/lang_datalog). In the following, we show some example programs with provenance requests (more in the `examples/datalogAndProvGraphs` directory), and corresponding provenance graphs (more in the `examples/datalogAndProvGraphs/graphs`) over the example relation `HOP`.
+PUG returns provenance information as so-called provenance graphs that explain why and how a (set of) existing and missing tuple in the result have derived. How to run scripts for computing provenance is available at [trial](https://github.com/UCDBG/PUG/wiki/trial). In the following, we show some example Datalog queries with provenance requests (more in the `examples/datalogAndProvGraphs` directory), and corresponding provenance graphs (more in the `examples/datalogAndProvGraphs/graphs`) over the sample relation `HOP`.
 
 
 ## Graph Types ##
