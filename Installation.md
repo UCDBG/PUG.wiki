@@ -36,7 +36,7 @@ Use your package manager to install the necessary build-tools (e.g., `apt-get`).
 
 + For **MonetDB** support, install Mapi library
 
-For detailed guide, go to [here](https://github.com/UCDBG/PUG/wiki/SetupBackends)
+For detailed guide, go to [SetupBackends](https://github.com/UCDBG/PUG/wiki/SetupBackends)
 
 
 
