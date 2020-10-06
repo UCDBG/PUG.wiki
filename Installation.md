@@ -24,9 +24,9 @@ Use your package manager to install the necessary build-tools (e.g., `apt-get`).
 
 
 ## Step2: Install and set-up dependencies for backends
-To build with **Oracle** support you need to install:
-+ Oracle **OCI** library
-+ **OCILIB** library (open source library wrapping OCI)
++ For **Oracle** support, install:
+    + Oracle **OCI** library
+    + **OCILIB** library (open source library wrapping OCI)
 
 To build with **PostgreSQL** support you need to install:
 + PostgreSQL's **libpq** client library
