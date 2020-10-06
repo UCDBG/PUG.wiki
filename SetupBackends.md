@@ -9,8 +9,8 @@ Oracle deploys the required **OIC** library as part of their instantclient packa
 
 #### Linux
 
-+ Move the extracted files to a directory of your choice. E.g., `$HOME/instantclient`. Now change to this directory and create  symbolic links for the libraries. You should see several `.so.XX.Y` files in the directory where `XX.Y` is the oracle version. 
-
++ Move the extracted files to a directory of your choice, e.g., `$HOME/instantclient`. 
++ Change to this directory and create symbolic links for the libraries. You should see several `.so.XX.Y` files in the directory where `XX.Y` is the oracle version.
 + You need to create links `libclntsh.so` and `libocci.so` in this directory that link to the files `libclntsh.so.XX.Y` and `libocci.so.XX.Y`:
 
 ```sh
@@ -18,9 +18,11 @@ ln -s libclntsh.so.XX.Y libclntsh.so
 ln -s libocci.so.XX.Y libocci.so
 ```
 
-You need to tell your system where to find these libraries. There are several ways how to do this.
-
-One option is to set the `LD_LIBRARY_PATH` path variable in your shell profile (e.g., `.bashrc`). Add your oracle instantclient path, e.g., `$HOME/instantclient`. Add the following line to the end of your `.bashrc` file:
++ Tell your system where to find these libraries
+    + Option1
+        + Set the `LD_LIBRARY_PATH` path variable in your shell profile (e.g., `.bashrc`)
+        + Add your oracle instantclient path, e.g., `$HOME/instantclient`
+        + Add the following line to the end of your `.bashrc` file:
 
 ```sh
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/instantclient
@@ -29,6 +31,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/instantclient
 Alternatively you can add the path to `/etc/ld.so.conf` and then run `/sbin/ldconfig`
 
 Run `sqlplus` to test whether your **OCI** setup is operational.
+
 
 #### Max OS X
 
